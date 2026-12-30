@@ -1,4 +1,4 @@
-import { createIce } from 'madness-engine/scenery/ice';
+import { createIce } from 'madness-classics/scenery/ice';
 import { GROUND, ROAD } from '../config.js';
 import { tileRange } from '../world/world.js';
 
